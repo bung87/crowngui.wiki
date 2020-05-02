@@ -57,6 +57,8 @@ Additional sizes: These are useful to have on hand as resources to make other fi
 
 ## Macos  
 
+https://developer.apple.com/design/human-interface-guidelines/macos/icons-and-images/app-icon/
+
 <table>
 <thead>
 <tr>
@@ -87,3 +89,13 @@ Additional sizes: These are useful to have on hand as resources to make other fi
 </tr>
 </tbody>
 </table>
+
+other resources:  
+
+https://icons8.com/articles/choosing-the-right-size-and-format-for-icons/  
+
+https://wiki.archlinux.org/index.php/Icons  
+
+https://github.com/therecipe/qt/wiki/Setting-the-Application-Icon#windows  
+
+https://wiki.archlinux.org/index.php/Desktop_entries
